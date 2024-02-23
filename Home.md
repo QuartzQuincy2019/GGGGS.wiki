@@ -14,3 +14,7 @@
 - 项目创建时间：2024年2月9日
 - 作者：QuartzQuincy2019 (Quincy K.)
 - 主文件：**`GGGGS.html`**
+
+## 使用方法
+- 在线使用：访问[**https://quartzquincy2019.github.io/GGGGS/GGGGS.html**](https://quartzquincy2019.github.io/GGGGS/GGGGS.html)即可。**适用于移动端、PC端**
+- 下载后使用：参见[**资源下载方法**](https://github.com/QuartzQuincy2019/GGGGS/wiki/Resource)。**仅适用于PC端**
