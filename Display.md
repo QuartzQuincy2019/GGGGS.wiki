@@ -32,6 +32,13 @@ class Character {
 构造函数能方便的登录一个角色的所有信息。在这之后，数组`CHARACTER_LIST`利用`new Character(...)`构造了所有角色对象。
 ## 二、利用识别名寻找角色对象
 ``` javascript
+// .\js\database.js
+var characterMap = {};
+for (var i = 0; i < CHARACTER_LIST.length; i++) {
+    var character = CHARACTER_LIST[i];
+    characterMap[character.name] = character;
+}
+
 // .\js\core.js
 /**
  * 通过角色识别名获取角色对象。
@@ -39,10 +46,8 @@ class Character {
  * @returns 角色(Character)类型的值，若未找到则返回false。
  */
 function findCharacter(characterName) {
-    for (var i = 0; i < CHARACTER_LIST.length; i++) {
-        if (CHARACTER_LIST[i].name == characterName) return CHARACTER_LIST[i];
-    }
-    return false;
+    var _chara = characterMap[characterName];
+    return _chara;
 }
 ```    
 由此，识别名与数组`CHARACTER_LIST`建立了密切联系。外部代码可通过函数`findCharacter()`找到对应的角色，从而获取该角色的一切信息。
