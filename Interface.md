@@ -9,7 +9,9 @@ GGGGS的界面设计较为简洁。GGGGS的界面很容易理解。
 ![400_04](https://github.com/QuartzQuincy2019/GGGGS/assets/79129150/755df7cd-5f86-42cf-9e34-c0bf07f2c7ec)    
 鼠标指针悬停于标题上时，标题会发生虚化。如图所示：    
 ![400_05](https://github.com/QuartzQuincy2019/GGGGS/assets/79129150/ff4a09f3-59b0-4eef-9475-c4733aea4a26)     
-横幅也可以是角色的全身像。
+横幅也可以是角色的全身站像（立绘）：    
+![400_06](https://github.com/QuartzQuincy2019/GGGGS/assets/79129150/3828f0b2-4154-49a6-9748-c38277c8bb28)    
+
 
 ## 卡片池
 **卡片池**，放置角色卡片的框。对应代码中 **`PoolBox`**。一般祈愿模式共有6个卡片池。     
