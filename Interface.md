@@ -6,9 +6,9 @@ GGGGS的界面设计较为简洁。GGGGS的界面很容易理解。
 **横幅**指的是标题`GGGGS`后方的背景图片。    
 横幅的背景图片会随着用户进行某些操作而发生变化。比如，用户选中**一般祈愿模式**中某个版本的卡池后，横幅背景图片会切换到对应版本的宣传图片。    
 这是选中`3.0`版本的一个卡池的效果：    
-![400_04](https://github.com/QuartzQuincy2019/GGGGS/assets/79129150/755df7cd-5f86-42cf-9e34-c0bf07f2c7ec)
+![400_04](https://github.com/QuartzQuincy2019/GGGGS/assets/79129150/755df7cd-5f86-42cf-9e34-c0bf07f2c7ec)    
 鼠标指针悬停于标题上时，标题会发生虚化。如图所示：    
-![400_05](https://github.com/QuartzQuincy2019/GGGGS/assets/79129150/1a672f46-0e8e-4af4-bac3-88c15a65ab97)
+![400_05](https://github.com/QuartzQuincy2019/GGGGS/assets/79129150/ff4a09f3-59b0-4eef-9475-c4733aea4a26)     
 横幅也可以是角色的全身像。
 
 ## 卡片池
