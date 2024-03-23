@@ -4,10 +4,13 @@ GGGGS的界面设计较为简洁。GGGGS的界面很容易理解。
 ***
 
 ## 卡片池
-**卡片池**，放置角色卡片的框。对应代码中 **`PoolBox`**。一共有6个卡片池。     
+**卡片池**，放置角色卡片的框。对应代码中 **`PoolBox`**。一般祈愿模式共有6个卡片池。     
 ![卡片池](https://github.com/QuartzQuincy2019/GGGGS/assets/79129150/c6552323-0837-4411-af79-91ee91927d66)   
 `v3.6.0`及以后，界面中添加了小标题`TipTitle`，用户可直接辨认卡池的功能：    
 ![360_43](https://github.com/QuartzQuincy2019/GGGGS/assets/79129150/e165a8be-d938-467f-aaa7-7a3a407c94ab)    
+`v4.0.0`及以后，对**集录祈愿模式**的卡池小标题进行了不同的标示：      
+![400_43](https://github.com/QuartzQuincy2019/GGGGS/assets/79129150/11be3151-14f3-4f37-be64-42d28709c6b4)      
+
 
 ### 卡片池布局
 #### 一级池
