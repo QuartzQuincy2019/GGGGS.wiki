@@ -50,8 +50,8 @@ GGGGS的界面设计较为简洁。GGGGS的界面很容易理解。
 * 火：红色
 * 岩：浅褐色
 ### 卡片名称
-如图所示：    
-![CharaName](https://github.com/QuartzQuincy2019/GGGGS/assets/79129150/a3a8bfc6-1ae8-485c-b97d-ece2af817d20)    
+如图所示：   
+![z](https://github.com/QuartzQuincy2019/GGGGS/assets/79129150/0d378f9f-727f-45eb-bbfc-95b8015671a3)     
 该样式在不同皮肤中略有差异。
 
 
