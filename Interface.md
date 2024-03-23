@@ -36,8 +36,8 @@ GGGGS的界面设计较为简洁。GGGGS的界面很容易理解。
 人物肖像图片文件的原大小为`256*256`（像素）。
 ### 卡片星级
 如图所示：**四星角色的卡片背景为紫色，五星角色卡片背景为橙色。**   
-![cardR](https://github.com/QuartzQuincy2019/GGGGS/assets/79129150/48cd4c6c-a973-4a43-8094-8805f3a7921e)
-![cardS](https://github.com/QuartzQuincy2019/GGGGS/assets/79129150/cd1411ae-5905-44d0-9d0d-d43261d36546)    
+![p](https://github.com/QuartzQuincy2019/GGGGS/assets/79129150/5ec7f0a9-bca8-4afb-a34d-856a6245accf)
+![g](https://github.com/QuartzQuincy2019/GGGGS/assets/79129150/60bf1e2a-9e90-4096-a25a-499af992de1d)    
 若鼠标指针悬停于其上，卡片背景将变为白色半透明。此时无法区分星级。
 ### 卡片属性
 如图所示：**卡片的边框颜色代表不同的元素。**   
