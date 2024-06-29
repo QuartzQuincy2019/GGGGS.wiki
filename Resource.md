@@ -23,10 +23,12 @@
 * `js`：JavaScript目录。**核心目录**，存放所有JS文件，控制网页中所有逻辑的实现。
 * `fonts`：字体目录。存放需要的特殊字体。
 * `img`：图像目录。存放角色肖像、横幅背景图片。
-* `mus`：音乐目录。存放音乐媒体。
+* *`mus`：音乐目录。存放音乐媒体。(已废弃)*
 #### img
 * `p_<characterName>`：角色肖像图片。`<characterName>`为角色的**识别名**。
 * `w_<characterName>`：角色立绘图片。
+* `n_<characterName>`：角色名片图片。
+* `Weapon_<weaponName>`：武器图片。
 * `Banner_<version>`：横幅图片。`<version>`为游戏的版本。
 * `transparent.png`：透明。用于替代“自定义卡池”下的横幅。
 #### js
